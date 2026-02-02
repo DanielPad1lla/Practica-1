@@ -30,15 +30,15 @@ console.log("Tu promedio es: ", prom);
 
 //Task 4
 
-let dolColon = 8.75*60
+let dolColon = 8.75*60;
 
-console.log("¿Quieres saber cuánto equivalen 60 dólares a colones? Pues si no quieres no me importa, porque es: ", dolColon)
+console.log("¿Quieres saber cuánto equivalen 60 dólares a colones? Pues si no quieres no me importa, porque es: ", dolColon);
 
 //Pregunta Reflexiva
 
-let texto = "Hola Mundo"
-let num = 1
+let texto = "Hola Mundo";
+let num = 1;
 
-console.log("La suma de un número y una letra es: ", texto + num)
+console.log("La suma de un número y una letra es: ", texto + num);
 
 //Vi que el código concatenaba el número y el texto. No los suma porque no interpretaba al texto como un número (porque mi variable es texto va) pero al intentar "sumar" los valores solo los concatenaba.
